@@ -1,4 +1,4 @@
-package com.snigzmotivation.portfolio;
+package com.snigzmotivation.portfolio.controller;
 
 import java.util.List;
 import java.util.Map;
